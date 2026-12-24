@@ -1,0 +1,10 @@
+Body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('background.gif');
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    text-decoration: wavy;
+    color: rgb(255, 118, 216);
+}

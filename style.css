@@ -1,0 +1,11 @@
+body{
+    background-image: url("image.png");
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    text-decoration-style: unset;
+    text-align: center;
+    color: rgb(255, 255, 255)    ;
+}
